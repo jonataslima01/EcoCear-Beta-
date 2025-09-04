@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoCeará - Consumo Consciente</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="#" class="logo">EcoCeará</a>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#hero" class="nav-link">Início</a></li>
+                    <li><a href="#education" class="nav-link">Educação</a></li>
+                    <li><a href="#games" class="nav-link">Jogos</a></li>
+                    <li><a href="#chatbot" class="nav-link">IA Consciente</a></li>
+                    <li><a href="#about" class="nav-link">Sobre</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="container">
+                <h1>Consumo Consciente no Ceará</h1>
+                <p>Aprenda, jogue e transforme seus hábitos de consumo com nossa plataforma educativa gamificada</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('education')">Começar Aprendizado</button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('games')">Jogar Agora</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="stats" class="stats-section">
+            <div class="container">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="1500">0</span>
+                    <p>Usuários Ativos</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="750">0</span>
+                    <p>Desafios Concluídos</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="2000">0</span>
+                    <p>Kg Reciclados</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="500">0</span>
+                    <p>Árvores Plantadas</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="education-section">
+            <div class="container">
+                <h2>Educação Ambiental</h2>
+                <p>Aprenda sobre consumo consciente de forma interativa e divertida</p>
+                <div class="education-cards">
+                    <div class="education-card" id="descarte-correto">
+                        <h3>Descarte Correto</h3>
+                        <p>Aprenda onde e como descartar diferentes tipos de materiais no Ceará</p>
+                        <button class="btn btn-primary">Saiba Mais</button>
+                    </div>
+                    <div class="education-card" id="compras-conscientes">
+                        <h3>Compras Conscientes</h3>
+                        <p>Dicas para fazer escolhas sustentáveis no seu dia a dia</p>
+                        <button class="btn btn-primary">Saiba Mais</button>
+                    </div>
+                    <div class="education-card" id="economia-energia">
+                        <h3>Economia de Energia</h3>
+                        <p>Reduza seu consumo energético e economize na conta de luz</p>
+                        <button class="btn btn-primary">Saiba Mais</button>
+                    </div>
+                    <div class="education-card" id="uso-agua">
+                        <h3>Uso Consciente da Água</h3>
+                        <p>Preserve este recurso tão importante para o nosso estado</p>
+                        <button class="btn btn-primary">Saiba Mais</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="data-and-graphs" class="data-and-graphs-section">
+            <div class="container">
+                <h2>Dados e Estatísticas sobre Consumo Consciente no Ceará</h2>
+                <div class="data-item">
+                    <h3>Perfil do Consumidor Consciente no Ceará</h3>
+                    <p>De acordo com uma enquete do TJCE, <strong>30% dos participantes eliminam desperdícios</strong>. Isso mostra uma crescente preocupação com o consumo consciente no estado.</p>
+                    <p><strong>Fonte:</strong> <a href="https://www.tjce.jus.br/noticias/enquete-tjce-perfil-do-consumidor-consciente-mostra-que-30-dos-participantes-eliminam-desperdicios/" target="_blank">TJCE - Enquete: Perfil do Consumidor Consciente</a></p>
+                </div>
+                <div class="data-item">
+                    <h3>Economia de Água no Ceará</h3>
+                    <p>Mesmo com um aporte hídrico de 55% em 2025, a economia de água deve continuar sendo uma prioridade no Ceará, devido à sua condição de semiárido.</p>
+                    <p><strong>Fonte:</strong> <a href="https://www.ceara.gov.br/2025/06/05/mesmo-com-aporte-hidrico-de-55-no-ceara-economia-de-agua-deve-continuar/" target="_blank">Governo do Ceará - Economia de Água</a></p>
+                </div>
+                <div class="data-item">
+                    <h3>Foco na Coleta Seletiva</h3>
+                    <p>O Ceará tem focado na coleta seletiva para reduzir a quantidade de resíduos sem reaproveitamento, com iniciativas para aumentar a reciclagem e diminuir o impacto ambiental.</p>
+                    <p><strong>Fonte:</strong> <a href="https://www.ceara.gov.br/2021/10/11/ceara-foca-na-coleta-seletiva-para-reduzir-quantidade-de-residuos-sem-reaproveitamento/" target="_blank">Governo do Ceará - Coleta Seletiva</a></p>
+                </div>
+                <div class="data-item">
+                    <h3>Ceará em Sustentabilidade Ambiental</h3>
+                    <p>O Ceará é o <strong>1º Estado do Nordeste em Sustentabilidade Ambiental</strong> e o 12º do Brasil neste quesito, segundo o Ranking de Competitividade dos Estados.</p>
+                    <p><strong>Fonte:</strong> <a href="https://www.ceara.gov.br/2024/03/06/ceara-e-o-1o-estado-do-nordeste-em-sustentabilidade-ambiental/" target="_blank">Governo do Ceará - Sustentabilidade Ambiental</a></p>
+                </div>
+                <div class="data-item">
+                    <h3>Preferência por Marcas Sustentáveis</h3>
+                    <p>Pesquisas indicam que <strong>88% dos consumidores optam por marcas com práticas sustentáveis</strong>, e o Ceará se destaca no ranking nacional nesse aspecto.</p>
+                    <p><strong>Fonte:</strong> <a href="https://frosty.com.br/sustentabilidade-e-consumo-88-dos-clientes-preferem-marcas-responsaveis-e-ceara-se-destaca-no-ranking-nacional/" target="_blank">Frosty - Sustentabilidade e Consumo</a></p>
+                </div>
+                <div class="data-item">
+                    <h3>Coleta de Material Reciclável pela Funceme</h3>
+                    <p>A Funceme recolheu <strong>1.752 quilos de material reciclável</strong> no período de julho a dezembro de 2024, demonstrando o engajamento em práticas sustentáveis.</p>
+                    <p><strong>Fonte:</strong> <a href="http://www.funceme.br/?p=13718" target="_blank">Funceme - Coleta de Resíduos Sólidos</a></p>
+                </div>
+                <div class="data-item">
+                    <h3>Uso da Água no Ceará</h3>
+                    <p>No Ceará, a <strong>irrigação agrícola domina o uso da água com 58% do consumo</strong>, seguida do abastecimento urbano (23%), da indústria (13%) e do abastecimento rural (3%).</p>
+                    <p><strong>Fonte:</strong> <a href="https://www.trt7.jus.br/index.php/noticias/todas-as-noticias/2834-consumo-consciente-e-tema-de-debate-sobre-dia-mundial-da-agua" target="_blank">TRT7 - Consumo Consciente e Água</a></p>
+                </div>
+            </div>
+        </section>
+
+        <section id="games" class="games-section">
+            <div class="container">
+                <h2>Educação Gamificada</h2>
+                <p>Aprenda brincando com nossos jogos e desafios</p>
+                <div class="game-cards">
+                    <div class="game-card">
+                        <h3>Quiz Ecológico</h3>
+                        <p>Teste seus conhecimentos sobre sustentabilidade</p>
+                        <div class="game-info">
+                            <span><i class="far fa-clock"></i> 5 min</span>
+                            <span><i class="fas fa-question-circle"></i> 10 perguntas</span>
+                        </div>
+                        <button class="btn btn-primary" onclick="startQuiz()">Jogar</button>
+                    </div>
+                    <div class="game-card">
+                        <h3>Separação de Lixo</h3>
+                        <p>Arraste os itens para as lixeiras corretas</p>
+                        <div class="game-info">
+                            <span><i class="far fa-clock"></i> 3 min</span>
+                            <span><i class="fas fa-box"></i> 20 itens</span>
+                        </div>
+                        <button class="btn btn-primary" onclick="startSortingGame()">Jogar</button>
+                    </div>
+                    <div class="game-card featured">
+                        <h3>Desafio da Semana</h3>
+                        <p><strong>3 dias sem descartáveis</strong></p>
+                        <p>Evite usar copos, pratos e talheres descartáveis</p>
+                        <div class="challenge-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%;"></div>
+                            </div>
+                            <span>Dia 1 de 3</span>
+                        </div>
+                        <button class="btn btn-accent" onclick="joinChallenge()">Participar</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="chatbot" class="chatbot-section">
+            <div class="container">
+                <h2>IA Consciente</h2>
+                <p>Tire suas dúvidas sobre consumo consciente com nossa assistente virtual</p>
+                <div class="chatbot-container">
+                    <div class="chatbot-header">
+                        <h3>EcoBot</h3>
+                        <span>Online</span>
+                    </div>
+                    <div class="chat-messages" id="chatMessages">
+                        <div class="message bot-message">
+                            <div class="message-avatar"><i class="fas fa-robot"></i></div>
+                            <div class="message-content">
+                                <p>Olá! Sou a EcoBot, sua assistente para consumo consciente no Ceará. Como posso ajudar você hoje?</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chat-input">
+                        <input type="text" id="messageInput" placeholder="Digite sua pergunta..." onkeypress="handleKeyPress(event)">
+                        <button class="btn btn-primary" onclick="sendMessage()"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                    <div class="chat-suggestions">
+                        <h4>Perguntas frequentes:</h4>
+                        <button class="btn btn-secondary" onclick="askQuestion('Onde descartar óleo de cozinha em Fortaleza?')">Descarte de óleo</button>
+                        <button class="btn btn-secondary" onclick="askQuestion('Como posso economizar água de forma eficiente?')">Economia de água</button>
+                        <button class="btn btn-secondary" onclick="askQuestion('Onde ficam os pontos de coleta seletiva em Fortaleza?')">Coleta seletiva</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2>Sobre o EcoCeará</h2>
+                <p>O EcoCeará é uma plataforma educativa dedicada a promover o consumo consciente no estado do Ceará. Nossa missão é educar pessoas de todas as idades sobre práticas sustentáveis através de uma experiência gamificada e interativa.</p>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <i class="fas fa-gamepad"></i>
+                        <p>Jogos educativos e desafios semanais</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-robot"></i>
+                        <p>Chatbot inteligente com dicas personalizadas</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Informações específicas para o Ceará</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-users"></i>
+                        <p>Comunidade engajada e colaborativa</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 EcoCeará. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
